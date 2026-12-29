@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "안전생활부 업무앱",
+  "short_name": "안전생활부",
+  "description": "안전생활부 업무앱 (안전생활부 부원용)",
+  "lang": "ko",
+  "start_url": "./?from=home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F3F5",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
