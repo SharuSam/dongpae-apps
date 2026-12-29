@@ -14,7 +14,7 @@ function draw() {
   if (!APP.key) { $('s2').hidden = $('s3').hidden = true; $('mail').hidden = false; return; }
   const ready = iOS ? inst && canPush() : canPush(), denied = ready && Notification.permission === 'denied';
   step('s2', !!sub, sub ? '이 휴대전화에서 알림이 켜져 있습니다.' : denied ? '알림이 차단되어 있습니다. 휴대전화 설정에서 이 앱이나 크롬의 알림을 허용한 뒤 다시 열어 주세요.' : ready ? '버튼을 누르고 <b>허용</b>을 고르세요.' : iOS ? '먼저 홈 화면에 추가한 뒤 그 아이콘으로 열어야 합니다. iOS 16.4 이상이 필요합니다.' : '이 브라우저는 알림을 지원하지 않습니다. 크롬에서 열어 주세요.', ready && !sub && !denied ? '알림 켜기' : '');
-  step('s3', same(), same() ? '연결을 마쳤습니다. 앱의 알림 화면에서 시험 알림을 보내 보세요.' : sub ? '앱이 열리면 <b>알림 연결하기</b>를 누르세요. 학교 계정(goedu.kr)으로 로그인해야 합니다.' : '알림을 켠 다음에 할 수 있습니다.', sub && !same() ? '앱과 연결하기' : '');
+  step('s3', same(), same() ? '연결을 마쳤습니다. 앱의 종 모양 버튼을 눌러 시험 알림을 보내 보세요.' : sub ? '앱이 열리면 <b>알림 연결하기</b>를 누르세요. 학교 계정(goedu.kr)으로 로그인해야 합니다.' : '알림을 켠 다음에 할 수 있습니다.', sub && !same() ? '앱과 연결하기' : '');
   $('off').hidden = !sub;
 }
 const bytes = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
